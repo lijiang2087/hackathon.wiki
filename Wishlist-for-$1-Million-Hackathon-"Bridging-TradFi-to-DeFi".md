@@ -7,13 +7,16 @@ Within the first theme, we have the following tracks:
 Liquidity – aggregation, arbitrage, fixed-income: 
 
 Strategy: [Harmony’s Vision on Cross-Chain & Cross-Exchange Pools](https://blog.harmony.one/harmony-roadmap-cross-chain-cross-exchange-pools/)
-Examples & References: fixed-rate income, sushi's kashi: lending, limit order, cross-exchange
 
-Middlewares – index, analytics, names:
+Examples & References: 
+Fixed-rate income
+Sushi's kashi: lending
+Limit order
+Cross-exchange
+
+Middlewares – index, analytics, names:	
 	
-	
-	
-Strategy: How to Aggregate Cross Chain Liquidity?
+Strategy: [How to Aggregate Cross Chain Liquidity?]
 Examples & References: crazy.one names, graph query, dune analytics, multisig safe
 	
 Applications – decentralized finance, non-fungible tokens, decentralized autonomous organizations:
