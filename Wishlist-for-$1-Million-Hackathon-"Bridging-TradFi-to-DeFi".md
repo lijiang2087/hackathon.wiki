@@ -1,10 +1,10 @@
 We describe our “wish list” of applications we’d love to see developers at the hackathon build.
 
-Theme 1: Cross Chains with Trustless Bridges
+# Theme 1: Cross Chains with Trustless Bridges
 
 Within the first theme, we have the following tracks:
 
-Liquidity – aggregation, arbitrage, fixed-income: 
+## Liquidity – aggregation, arbitrage, fixed-income: 
 
 Strategy: [Harmony’s Vision on Cross-Chain & Cross-Exchange Pools](https://blog.harmony.one/harmony-roadmap-cross-chain-cross-exchange-pools/)
 
@@ -18,7 +18,7 @@ Limit order
 
 Cross-exchange
 
-Middlewares – index, analytics, names:	
+## Middlewares – index, analytics, names:	
 	
 Strategy: [How to Aggregate Cross Chain Liquidity?]
 
@@ -32,7 +32,7 @@ dune analytics
 
 multisig safe
 	
-Applications – decentralized finance, non-fungible tokens, decentralized autonomous organizations:
+## Applications – decentralized finance, non-fungible tokens, decentralized autonomous organizations:
 		
 Strategy: The Way of Harmony DAOs
 
@@ -46,7 +46,7 @@ timeless: moment nft & curator dao
 
 crypto domains 
 
-Platform – network, EVM (Ethereum Virtual Machine), bridges:
+## Platform – network, EVM (Ethereum Virtual Machine), bridges:
 		
 Strategy: Harmony as Interoperable Layer-2 for Ethereum
 
@@ -60,33 +60,33 @@ bridge vs layer2
 
 tx delegation
 
-Theme 2: Social Wallet with Keyless Security
+# Theme 2: Social Wallet with Keyless Security
 
-Gateways – fiat onramp, privacy, wallets
-
-Reference: 
-
-Examples: 
-
-Onboarding – api, portals, kyc
+## Gateways – fiat onramp, privacy, wallets
 
 Reference: 
 
 Examples: 
 
-Regional – stablecoins, foreign exchange, distributor
+## Onboarding – api, portals, kyc
 
 Reference: 
 
 Examples: 
 
-Applications – corporate finance, loyalty points, social impacts
+## Regional – stablecoins, foreign exchange, distributor
 
 Reference: 
 
 Examples: 
 
-Theme 3: Cross Border with Fintech Integrations
+## Applications – corporate finance, loyalty points, social impacts
+
+Reference: 
+
+Examples: 
+
+# Theme 3: Cross Border with Fintech Integrations
 
 Platform & Regional Partners:
 
